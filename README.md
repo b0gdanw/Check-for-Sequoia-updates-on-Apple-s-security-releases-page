@@ -1,4 +1,4 @@
-# Check-for-Sequoia-updates-on-Apple-s-security-releases-page
+# Check for Sequoia updates on Apple's security releases page
 Script created by OpenAI Codex 5.5 based on b0gdanw's prompts
 
 Checks Apple’s security releases page (https://support.apple.com/en-us/100100) for new “macOS Sequoia 15” entries.
