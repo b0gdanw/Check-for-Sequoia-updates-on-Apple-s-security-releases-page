@@ -27,7 +27,7 @@ Display the help information:
 
 Print the current Sequoia entries identified and saved into ~/Library/Application Support/macos-sequoia15-watch/seen_entries.txt
 
-```/Applications/Util/check_macos_sequoia15_security_release.zsh --print-current```
+```/Applications/check_macos_sequoia15_security_release.zsh --print-current```
 
 Uninstall the launch agent:
 
