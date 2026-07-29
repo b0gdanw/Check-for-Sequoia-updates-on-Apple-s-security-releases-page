@@ -21,6 +21,8 @@ Install the launch agent that checks daily:
 
 ```/Applications/check_macos_sequoia15_security_release.zsh --install```
 
+To allow it to display a notification when a new macOS Sequoia version is detected, open Scrip Editor (/Applications/Utilities/Script Editor), copy-paste and run ```display notification "test" with title "test"``` and allow Scrip Editor to display notifications.
+
 Display the help information:
 
 ```/Applications/check_macos_sequoia15_security_release.zsh --help```
